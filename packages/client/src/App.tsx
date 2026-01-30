@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Button } from "./components/ui/button";
 
 function App() {
   const [message, setMessage] = useState("");
@@ -11,8 +12,9 @@ function App() {
   }, []);
 
   return (
-    <div>
-      <h1 className="text-2xl font-bold p-4">{message || "Loading..."}</h1>
+    <div className="p-4">
+      <h1 className="text-2xl font-bold">{message || "Loading..."}</h1>
+      <Button onClick={() => alert("Button clicked!")}>Click Me</Button>
     </div>
   );
 }
